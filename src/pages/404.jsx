@@ -5,7 +5,7 @@ import Head from "../components/globals/Head";
 const NotFound = () => {
   return (
     <>
-      <Head pageTitle="Page Not Found" />
+      <Head title="Page Not Found" />
       <div className="h-[80vh] py-[60px] md:py-[100px] px-7 w-[100vw] flex flex-col items-center justify-center">
         <p>
           The page you are trying to visit does not exist on this app. Looks
