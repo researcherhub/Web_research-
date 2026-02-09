@@ -1,3 +1,3 @@
-# Marse admin web application
+# Researcher Hub Landing page
 
-Welcome to the Marse admin web application. Enjoy, but be sure you are granted permissions to view this code base.
+Welcome to the Researcher Hub landing page. Enjoy, but be sure you are granted permissions to view this code base.
