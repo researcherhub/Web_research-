@@ -1,11 +1,6 @@
+import { stats } from '../data/data'
+
 const Stats = () => {
-  const stats = [
-    { number: "500+", label: "Active Researchers" },
-    { number: "50+", label: "Institutions" },
-    { number: "1000+", label: "Research Posts" },
-    { number: "20+", label: "Fields of Study" }
-  ];
-  
   return (
     <div className="py-16 bg-gradient-to-r from-blue-600 to-purple-600">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -24,3 +19,4 @@ const Stats = () => {
 
 
 export default Stats;
+

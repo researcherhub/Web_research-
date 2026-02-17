@@ -1,29 +1,7 @@
-import { Users, FileText, TrendingUp, Shield } from 'lucide-react'
+import { features } from '../data/data'
+
 
 const Features = () => {
-  const features = [
-    {
-      icon: Users,
-      title: "Connect & Collaborate",
-      description: "Network with researchers across Nigeria, discover colleagues in your field, and build meaningful professional relationships."
-    },
-    {
-      icon: FileText,
-      title: "Share Your Research",
-      description: "Publish blog posts, share progress updates, and showcase your ongoing work to the research community in real-time."
-    },
-    {
-      icon: TrendingUp,
-      title: "Gain Visibility",
-      description: "Increase the impact of your research with a dedicated platform designed specifically for Nigerian researchers."
-    },
-    {
-      icon: Shield,
-      title: "Verified Profiles",
-      description: "Build trust with verified researcher profiles linked to recognized Nigerian institutions and universities."
-    }
-  ];
-
   return (
     <div id="features" className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
       <div className="max-w-7xl mx-auto">

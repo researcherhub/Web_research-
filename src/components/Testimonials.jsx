@@ -1,28 +1,6 @@
-const Testimonials = () => {
+import { testimonials } from '../data/data'
 
-  const testimonials = [
-    {
-      name: "Dr. Adebayo Okonkwo",
-      role: "Environmental Science",
-      institution: "University of Lagos",
-      quote: "Researcher Hub has transformed how I share my coastal erosion research. The platform makes collaboration effortless.",
-      avatar: "AO"
-    },
-    {
-      name: "Prof. Chinwe Okeke",
-      role: "Agricultural Science",
-      institution: "University of Nigeria, Nsukka",
-      quote: "Finally, a space where Nigerian researchers can connect and share knowledge. The blogging feature is invaluable.",
-      avatar: "CO"
-    },
-    {
-      name: "Dr. Ibrahim Musa",
-      role: "Public Health",
-      institution: "Ahmadu Bello University",
-      quote: "The networking capabilities have helped me find collaborators I never would have discovered otherwise.",
-      avatar: "IM"
-    }
-  ];
+const Testimonials = () => {
 
   return (
     <>
